@@ -1,0 +1,22 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+#clock-container {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 5rem;
+    display: flex;
+    gap: 10px;
+}
+
+#clock-container span {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #ddd;
+}
